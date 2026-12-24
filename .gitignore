@@ -1,0 +1,8 @@
+*.env
+!*.sops.env
+*.decrypted
+*.agekey
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
