@@ -1,0 +1,1 @@
+ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGBSOCRWdMrzGrRJ5BKFILN8IpQ8lBMZb11xqX/Q8G+Q kalin@evgenyklnn"
